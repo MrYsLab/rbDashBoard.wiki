@@ -1,1 +1,1 @@
-Copyright (C) 2015 Alan Yorinks
+Copyright (C) 2015 Alan Yorinks All Rights Reserved
