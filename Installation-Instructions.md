@@ -17,7 +17,7 @@ python3 redbot.py
 
 In a short time, your browser should open to the rbDashBoard page. For information on the rbDashBoard web page, click here.
 
-**IMPORTANT NOTE:** Google Chrome sends out error messages to the console. This is a known bug in Chrome and these messages can be safely ignored.
+**IMPORTANT NOTE:** rbDashBoard uses the Python webbrowser package to open up the dashboard web page.. There is a known bug in Google Chrome that will send warning messages to the console when the browser is opened using this package.. These warnings can be safely ignored.
 
 
 
