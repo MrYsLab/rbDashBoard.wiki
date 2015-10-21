@@ -25,7 +25,7 @@ optional arguments:
   -handshake HANDSHAKE  IP Device Handshake String
 ```
 
-After starting redbot.py, your browser should open to the rbDashBoard page. For information on using the rbDashBoard web page, click [here](https://github.com/MrYsLab/rbDashBoard/wiki/Working-With-The-DashBoard).
+After starting redbot.py, your browser should open to the rbDashBoard page. For information on using the rbDashBoard web page, click [here](https://github.com/MrYsLab/rbDashBoard/wiki/Using-rbDashBoard).
 
 **IMPORTANT NOTE:** rbDashBoard uses the Python webbrowser package to open up the dashboard web page. There is a known bug in Google Chrome that will send warning and error messages to the console when the browser is opened using this package. These warnings can be safely ignored.
 
