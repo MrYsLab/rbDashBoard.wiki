@@ -22,7 +22,8 @@ optional arguments:
   -wait WAIT            Arduino wait time
   -ipAddr IP_ADDR       Arduino IP Address (WiFly)
   -ipPort IP_PORT       Arduino IP port (WiFly)
-  -handshake HANDSHAKE  IP Device Handshake String
+  -handshake HANDSHAKE  IP Device Handshake String (WiFly)
+
 
 ```
 
