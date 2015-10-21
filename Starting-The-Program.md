@@ -20,9 +20,10 @@ optional arguments:
   -h, --help            show this help message and exit
   -comport COM          Arduino COM port
   -wait WAIT            Arduino wait time
-  -ipAddr IP_ADDR       Arduino IP Address (WiFly
-  -ipPort IP_PORT       Arduino IP port (WiFly
+  -ipAddr IP_ADDR       Arduino IP Address (WiFly)
+  -ipPort IP_PORT       Arduino IP port (WiFly)
   -handshake HANDSHAKE  IP Device Handshake String
+
 ```
 
 After starting redbot.py, your browser should open to the rbDashBoard page. For information on using the rbDashBoard web page, click [here](https://github.com/MrYsLab/rbDashBoard/wiki/Using-rbDashBoard).
